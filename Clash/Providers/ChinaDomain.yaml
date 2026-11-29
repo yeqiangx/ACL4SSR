@@ -68,6 +68,7 @@ payload:
   - DOMAIN-SUFFIX,aliapp.org
   - DOMAIN-SUFFIX,alibaba.com
   - DOMAIN-SUFFIX,alibabacloud.com
+  - DOMAIN-SUFFIX,alibabachengdun.com
   - DOMAIN-SUFFIX,alibabausercontent.com
   - DOMAIN-SUFFIX,alicdn.com
   - DOMAIN-SUFFIX,alicloudccp.com
@@ -86,6 +87,7 @@ payload:
   - DOMAIN-SUFFIX,autonavi.com
   - DOMAIN-SUFFIX,dingtalk.com
   - DOMAIN-SUFFIX,ele.me
+  - DOMAIN-SUFFIX,elemecdn.com
   - DOMAIN-SUFFIX,hichina.com
   - DOMAIN-SUFFIX,mmstat.com
   - DOMAIN-SUFFIX,mxhichina.com
@@ -93,6 +95,7 @@ payload:
   - DOMAIN-SUFFIX,taobao.com
   - DOMAIN-SUFFIX,taobaocdn.com
   - DOMAIN-SUFFIX,tbcache.com
+  - DOMAIN-SUFFIX,tbcdn.cn
   - DOMAIN-SUFFIX,tbcdn.com
   - DOMAIN-SUFFIX,tmall.com
   - DOMAIN-SUFFIX,tmall.hk
@@ -382,6 +385,7 @@ payload:
   - DOMAIN,wmsjsteam.com
   - DOMAIN,dl.steam.clngaa.com
   - DOMAIN,dl.steam.ksyna.com
+  - DOMAIN,gstore.val.manlaxy.com
   - DOMAIN,st.dl.bscstorage.net
   - DOMAIN,st.dl.eccdnx.com
   - DOMAIN,st.dl.pinyuncloud.com
@@ -392,6 +396,7 @@ payload:
 
   # Tencent
   - DOMAIN-SUFFIX,foxmail.com
+  - DOMAIN-SUFFIX,gcloudsvcs.com
   - DOMAIN-SUFFIX,gtimg.com
   - DOMAIN-SUFFIX,idqqimg.com
   - DOMAIN-SUFFIX,igamecj.com
@@ -498,6 +503,7 @@ payload:
   - DOMAIN-SUFFIX,air-matters.io
   - DOMAIN-SUFFIX,aixifan.com
   - DOMAIN-SUFFIX,algocasts.io
+  - DOMAIN-SUFFIX,asklink.com
   - DOMAIN-SUFFIX,babytree.com
   - DOMAIN-SUFFIX,babytreeimg.com
   - DOMAIN-SUFFIX,baicizhan.com
@@ -721,3 +727,9 @@ payload:
   - DOMAIN-SUFFIX,zhuihd.com
   - DOMAIN-SUFFIX,cmbchina.com
   - DOMAIN-SUFFIX,95516.com
+  - DOMAIN,cn.download.nvidia.com
+  - DOMAIN-SUFFIX,made-in-china.com
+  - DOMAIN-SUFFIX,micstatic.com
+  - DOMAIN-SUFFIX,focuschina.com
+  - DOMAIN-SUFFIX,vemic.com
+  - DOMAIN-SUFFIX,trademessenger.com
